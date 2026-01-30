@@ -1,0 +1,16 @@
+[project]
+name = "atmosphere-weather"
+version = "0.1.0"
+description = "A FastAPI weather application"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "requests",
+    "jinja2",
+    "python-multipart",
+    "python-dotenv"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
